@@ -1,0 +1,572 @@
+[
+  {
+    "cluster": 1,
+    "latitude": 40.718,
+    "name": "Jiayu",
+    "longitude": 74.014
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.713,
+    "name": "Isaac",
+    "longitude": 74.006
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.338,
+    "name": "Jared",
+    "longitude": 74.269
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.71,
+    "name": "Lara",
+    "longitude": 74.0
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.173,
+    "name": "Anthony",
+    "longitude": 74.59
+  },
+  {
+    "cluster": 1,
+    "latitude": 39.018,
+    "name": "Willem",
+    "longitude": 77.209
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.25,
+    "name": "Aashish",
+    "longitude": 75.166
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.728,
+    "name": "Mehak Rajoria",
+    "longitude": 73.795
+  },
+  {
+    "cluster": 1,
+    "latitude": 39.018,
+    "name": "Alex Zhang",
+    "longitude": 77.209
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.929,
+    "name": "Amy",
+    "longitude": 73.103
+  },
+  {
+    "cluster": 1,
+    "latitude": 39.953,
+    "name": "Anna",
+    "longitude": 75.169
+  },
+  {
+    "cluster": 1,
+    "latitude": 39.961,
+    "name": "Maria",
+    "longitude": 75.606
+  },
+  {
+    "cluster": 1,
+    "latitude": 42.2,
+    "name": "Tyler",
+    "longitude": 71.425
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.96,
+    "name": "Sophie",
+    "longitude": 74.12
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.852,
+    "name": "Ian",
+    "longitude": 73.719
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.713,
+    "name": "Isabella",
+    "longitude": 74.006
+  },
+  {
+    "cluster": 1,
+    "latitude": 41.142,
+    "name": "Lilly",
+    "longitude": 73.358
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.498,
+    "name": "Kelly",
+    "longitude": 74.489
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.798,
+    "name": "Jocelyn",
+    "longitude": 73.542
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.76,
+    "name": "Taran",
+    "longitude": 73.984
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.718,
+    "name": "Sharon",
+    "longitude": 73.845
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.91,
+    "name": "Shriya",
+    "longitude": 74.38
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.872,
+    "name": "Hannah",
+    "longitude": 73.457
+  },
+  {
+    "cluster": 1,
+    "latitude": 38.744,
+    "name": "William",
+    "longitude": 77.241
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.645,
+    "name": "David ",
+    "longitude": 74.349
+  },
+  {
+    "cluster": 1,
+    "latitude": 41.39,
+    "name": "Joshua",
+    "longitude": 73.96
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.999,
+    "name": "Evan",
+    "longitude": 73.821
+  },
+  {
+    "cluster": 1,
+    "latitude": 40.849,
+    "name": "Sophia",
+    "longitude": 73.645
+  },
+  {
+    "cluster": 1,
+    "latitude": 39.953,
+    "name": "Karthi Ramiah",
+    "longitude": 75.165
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.663,
+    "name": "Abdou Diallo",
+    "longitude": -73.961
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.241,
+    "name": "John",
+    "longitude": -75.284
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.85,
+    "name": "Blake",
+    "longitude": -73.48
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.78,
+    "name": "Sivan",
+    "longitude": -73.98
+  },
+  {
+    "cluster": 2,
+    "latitude": 41.0,
+    "name": "David",
+    "longitude": -73.79
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.71,
+    "name": "Chaych",
+    "longitude": -74.0
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.73,
+    "name": "Riley",
+    "longitude": -73.935
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.731,
+    "name": "Violet",
+    "longitude": -73.935
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.638,
+    "name": "Max",
+    "longitude": -74.451
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.412,
+    "name": "Anika Dugal",
+    "longitude": -74.308
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.765,
+    "name": "Izz",
+    "longitude": -73.831
+  },
+  {
+    "cluster": 2,
+    "latitude": 39.412,
+    "name": "Priyanka",
+    "longitude": -77.425
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.765,
+    "name": "Janna",
+    "longitude": -73.831
+  },
+  {
+    "cluster": 2,
+    "latitude": 38.985,
+    "name": "Will",
+    "longitude": -77.095
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.903,
+    "name": "Riya",
+    "longitude": -73.134
+  },
+  {
+    "cluster": 2,
+    "latitude": 41.089,
+    "name": "Cyril",
+    "longitude": -74.144
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.8,
+    "name": "Jules",
+    "longitude": -73.741
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.298,
+    "name": "Ben",
+    "longitude": -74.619
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.963,
+    "name": "Giacomo P",
+    "longitude": -74.133
+  },
+  {
+    "cluster": 2,
+    "latitude": 39.99,
+    "name": "Erica",
+    "longitude": -74.94
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.872,
+    "name": "Hannah",
+    "longitude": -73.457
+  },
+  {
+    "cluster": 2,
+    "latitude": 41.47,
+    "name": "Ah Crazy",
+    "longitude": -73.49
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.298,
+    "name": "Ben",
+    "longitude": -74.619
+  },
+  {
+    "cluster": 2,
+    "latitude": 39.199,
+    "name": "Nathan",
+    "longitude": -76.909
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.718,
+    "name": "Ellen",
+    "longitude": -74.014
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.731,
+    "name": "Jonah",
+    "longitude": -73.935
+  },
+  {
+    "cluster": 2,
+    "latitude": 39.086,
+    "name": "Rhea",
+    "longitude": -77.161
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.706,
+    "name": "Caroline",
+    "longitude": -73.664
+  },
+  {
+    "cluster": 2,
+    "latitude": 41.142,
+    "name": "Lucia",
+    "longitude": -73.358
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.713,
+    "name": "George",
+    "longitude": -74.006
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.725,
+    "name": "Gavin",
+    "longitude": -73.636
+  },
+  {
+    "cluster": 2,
+    "latitude": 38.985,
+    "name": "Daniel",
+    "longitude": -77.095
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.792,
+    "name": "Amanda",
+    "longitude": -73.64
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.09,
+    "name": "Zane",
+    "longitude": -75.27
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.173,
+    "name": "Anthony",
+    "longitude": -74.59
+  },
+  {
+    "cluster": 2,
+    "latitude": 40.713,
+    "name": "David",
+    "longitude": -74.006
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.691,
+    "name": "Abhinav Meduri",
+    "longitude": -78.794
+  },
+  {
+    "cluster": 3,
+    "latitude": 36.001,
+    "name": "Ethan",
+    "longitude": -78.938
+  },
+  {
+    "cluster": 3,
+    "latitude": 36.15,
+    "name": "mayah",
+    "longitude": -79.14
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.792,
+    "name": "Krish Yadav",
+    "longitude": -78.781
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.802,
+    "name": "Jad",
+    "longitude": -78.905
+  },
+  {
+    "cluster": 3,
+    "latitude": 34.035,
+    "name": "Ratish",
+    "longitude": -81.211
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.227,
+    "name": "Moomoo",
+    "longitude": -80.843
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.792,
+    "name": "Leonard Yang",
+    "longitude": -78.781
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.69,
+    "name": "Arnav Meduri",
+    "longitude": -78.79
+  },
+  {
+    "cluster": 3,
+    "latitude": 34.041,
+    "name": "Arya",
+    "longitude": -81.17
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.831,
+    "name": "Poorvaja",
+    "longitude": -78.889
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.994,
+    "name": "John",
+    "longitude": -78.899
+  },
+  {
+    "cluster": 3,
+    "latitude": 36.073,
+    "name": "Dishita",
+    "longitude": -79.792
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.79,
+    "name": "Lisa",
+    "longitude": -78.78
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.745,
+    "name": "Austin",
+    "longitude": -81.685
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.227,
+    "name": "Leah",
+    "longitude": -80.843
+  },
+  {
+    "cluster": 3,
+    "latitude": 36.008,
+    "name": "Val Kasabrukhau",
+    "longitude": -78.922
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.99,
+    "name": "Andy Li",
+    "longitude": -78.9
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.792,
+    "name": "Alana",
+    "longitude": -78.781
+  },
+  {
+    "cluster": 3,
+    "latitude": 36.006,
+    "name": "Ezequiel",
+    "longitude": -78.92
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.227,
+    "name": "Harvyn",
+    "longitude": -80.843
+  },
+  {
+    "cluster": 3,
+    "latitude": 36.019,
+    "name": "Tony",
+    "longitude": -78.918
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.227,
+    "name": "Mooshie",
+    "longitude": -80.843
+  },
+  {
+    "cluster": 3,
+    "latitude": 34.89,
+    "name": "Dolphin",
+    "longitude": -79.71
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.792,
+    "name": "Joey",
+    "longitude": -78.781
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.885,
+    "name": "Arnav",
+    "longitude": -78.631
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.961,
+    "name": "StephenC",
+    "longitude": -79.029
+  },
+  {
+    "cluster": 3,
+    "latitude": 36.008,
+    "name": "Ethan",
+    "longitude": -78.922
+  },
+  {
+    "cluster": 3,
+    "latitude": 35.216,
+    "name": "Sophie",
+    "longitude": -80.954
+  },
+  {
+    "cluster": 3,
+    "latitude": 36.01,
+    "name": "Elina",
+    "longitude": -78.922
+  }
+]
